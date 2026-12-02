@@ -26,7 +26,7 @@ I used published train, bus and city transit timetables to model journeys from *
 
 ## Interactive map
 
-**[Open the interactive map in your browser]({{ '/assets/maps/travel-time-to-prague/index.html' | relative_url }})**
+**[Open the interactive map in your browser](https://petr-salomoun.github.io/assets/maps/travel-time-to-prague/index.html)**
 
 ## Static maps
 
