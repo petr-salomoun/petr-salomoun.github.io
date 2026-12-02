@@ -139,20 +139,28 @@
 
     <header class="page-header" role="banner">
       <h1 class="project-name">{{ page.title | default: site.title | default: site.github.repository_name }}</h1>
-      <h2 class="project-tagline">{{ page.description | default: site.description | default: site.github.project_tagline }}</h2>
-      {% if site.github.is_project_page %}
-        <a href="{{ site.github.repository_url }}" class="btn">View on GitHub</a>
+      <p class="project-tagline">{{ page.description | default: site.description | default: site.github.project_tagline }}</p>
+      {% if page.layout == 'post' %}
+        <p class="post-byline"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>{% if page.author %} · {{ page.author }}{% endif %}</p>
       {% endif %}
-      {% if site.show_downloads %}
-        <a href="{{ site.github.zip_url }}" class="btn">Download .zip</a>
-        <a href="{{ site.github.tar_url }}" class="btn">Download .tar.gz</a>
-      {% endif %}
+      <nav class="header-actions" aria-label="Page actions">
+        {% unless page.url == '/' or page.url == '/index.html' %}
+          <a href="{{ '/' | relative_url }}" class="btn">Blog home</a>
+        {% endunless %}
+        {% if page.github_repo %}
+          <a href="https://github.com/{{ page.github_repo }}" class="btn">View source code and data</a>
+        {% endif %}
+        {% unless page.layout == 'post' %}
+          {% if site.github.is_project_page %}
+            <a href="{{ site.github.repository_url }}" class="btn">View on GitHub</a>
+          {% endif %}
+          {% if site.show_downloads %}
+            <a href="{{ site.github.zip_url }}" class="btn">Download .zip</a>
+            <a href="{{ site.github.tar_url }}" class="btn">Download .tar.gz</a>
+          {% endif %}
+        {% endunless %}
+      </nav>
     </header>
-
-    <nav class="site-navigation" aria-label="Main navigation">
-      <a href="{{ '/' | relative_url }}"{% if page.url == '/' or page.url == '/index.html' %} aria-current="page"{% endif %}>Home</a>
-      <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
-    </nav>
 
     <main id="content" class="main-content" role="main">
       {{ content }}
