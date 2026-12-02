@@ -26,16 +26,23 @@ I used published train, bus and city transit timetables to model journeys from *
 
 ## Interactive map
 
-**[Open the map full screen]({{ '/assets/maps/travel-time-to-prague/index.html' | relative_url }})**
+**[Open the interactive map in your browser]({{ '/assets/maps/travel-time-to-prague/index.html' | relative_url }})**
 
-Use the map controls to zoom, explore municipalities and switch between weekday, weekend and morning departures. The default view uses all 336 half-hourly ready-to-leave times from 30 Nov–6 Dec (all week, all day). All three measures use the same legend; best, average and worst use starts with a route.
+## Static maps
 
-<iframe
-  title="Interactive map of travel times to Prague from Czech municipalities"
-  src="{{ '/assets/maps/travel-time-to-prague/index.html' | relative_url }}"
-  loading="lazy"
-  style="width: 100%; height: 80vh; min-height: 450px; border: 1px solid #d1d5db;"
-></iframe>
+These previews use all 336 half-hourly ready-to-leave times from 30 Nov–6 Dec (all week, all day). All three use the same legend; best, average and worst use starts with a route.
+
+**Best**
+
+![Best travel time to Prague from Czech municipalities](https://raw.githubusercontent.com/petr-salomoun/travel-time-to-prague/c4b56d536282925bd8e49f284665c41d792ffbbf/data/map-best.png)
+
+**Average**
+
+![Average travel time to Prague from Czech municipalities](https://raw.githubusercontent.com/petr-salomoun/travel-time-to-prague/c4b56d536282925bd8e49f284665c41d792ffbbf/data/map-average.png)
+
+**Worst**
+
+![Worst travel time to Prague from Czech municipalities](https://raw.githubusercontent.com/petr-salomoun/travel-time-to-prague/c4b56d536282925bd8e49f284665c41d792ffbbf/data/map-worst.png)
 
 ## The advantage of starting at a hub
 
