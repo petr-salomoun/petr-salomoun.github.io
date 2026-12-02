@@ -24,6 +24,45 @@
   color: var(--text-color);
 }
 
+.site-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.site-navigation > a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.65rem 1.25rem;
+  border: 2px solid var(--secondary-color);
+  border-radius: 6px;
+  background: var(--secondary-color);
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.site-navigation > a:hover {
+  background: #103f70;
+  border-color: #103f70;
+}
+
+.site-navigation > a[aria-current="page"] {
+  background: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.site-navigation > a:focus-visible {
+  outline: 3px solid var(--heading-color);
+  outline-offset: 3px;
+}
+
 /* Better heading hierarchy */
 .main-content h1 {
   font-size: 2.5em !important;
